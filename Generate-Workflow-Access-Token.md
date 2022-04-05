@@ -1,4 +1,4 @@
-#### Because this template has workflow templates, you'll need to create a Personal Access Token with workflow permissions.  This will allow the <a href="../../actions">Setup Repository Action</a> to modify and create the CI/CD workflow files.
+Because this template has workflow templates, you'll need to create a Personal Access Token with workflow permissions.  This will allow the <a href="../../actions">Setup Repository Action</a> to modify and create the CI/CD workflow files.
 
 1. In Github, go to Settings -> Developer Settings -> Personal Access Tokens tab.
 ![image](https://user-images.githubusercontent.com/1085747/161677808-50c9d4c8-d882-4ab3-8980-5b921e849174.png)
