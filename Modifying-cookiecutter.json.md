@@ -1,4 +1,4 @@
-In order for this template repository to be effective, it leverages a library called [cookiecutter]().  This library handles all of the renaming and moving of files into their final destination.  There are few values to configure here, described below.  Once this file is updated and the changes are committed, the Setup Repository action will run.
+In order for this template repository to be effective, it leverages a library called [cookiecutter](https://github.com/cookiecutter/cookiecutter).  This library handles all of the renaming and moving of files into their final destination.  There are few values to configure here, described below.  Once this file is updated and the changes are committed, the Setup Repository action will run.
 
 - **project_name** -
 - **author** -
