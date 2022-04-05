@@ -10,13 +10,13 @@ Welcome to the XLTemplateMod wiki!
 
 ## What Is This Project?
 - This is a boilerplate mod project for SkaterXL that allows you to quickly get a buildable, installable mod running within minutes with CI/CD capabilities in Github.
-  - Contains 2 classes, `Main.cs` and `Settings.cs`:
-    - `Main.cs` is generally your starting point our how the mod will initially get invoked (configured via `Info.json`).  
-    - `Settings.cs` is a basic implementation of Unity Mod Manager settings -- you could use this to save/load mod settings that display in the Unity Mod 
-Manager pop up.
-    - `.gitignore` - Standard Github VisualStudio .gitignore.  Keeps you from unintentionally versioning files that are generated at compile time, for example.
-    - `README.md` - basic readme, by default only has the project name in it.
-    - `repository.json` - this is used by Unity Mod Manager.  Keeping this file up to date (the workflows will do it for you 😉) allows you to update the mod within Unity Mod Manager.
+  - `.github/workflows/msbuild.yml` - A Github Actions workflow that will automatically build your project on any commit to `main` or merged pull request into `main`. 
+  - `.github/workflows/deploy.yml` - A Github Actions workflow that will automatically build, compress, and deploy your version to mod.io with changelogs.
+  - `ProjectName\Main.cs` is generally your starting point our how the mod will initially get invoked (configured via `Info.json`).  
+  - `ProjectName\Settings.cs` is a basic implementation of Unity Mod Manager settings -- you could use this to save/load mod settings that display in the Unity Mod Manager pop up.
+  - `.gitignore` - Standard Github VisualStudio .gitignore.  Keeps you from unintentionally versioning files that are generated at compile time, for example.
+  - `README.md` - basic readme, by default only has the project name in it.
+  - `repository.json` - this is used by Unity Mod Manager.  Keeping this file up to date (the workflows will do it for you 😉) allows you to update the mod within Unity Mod Manager.
 
 ## What Are Workflows and How Will They Help Me?
 - they're awesome
