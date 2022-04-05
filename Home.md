@@ -7,3 +7,11 @@ Welcome to the XLTemplateMod wiki!
 1. [Modify cookiecutter.json.](../../edit/main/cookiecutter.json) [(Read More)](https://github.com/MCBTay/XLTemplateMod/wiki/Modifying-cookiecutter.json)
 1. [Wait for action to complete.]()
 1. Clone your repository down to your local system, and happy modding!
+
+## What's In This Project?
+- some things
+- some other things
+
+## What Are Workflows and How Will They Help Me?
+- they're awesome
+- you should use them
