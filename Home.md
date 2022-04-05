@@ -9,9 +9,8 @@ Welcome to the XLTemplateMod wiki!
 1. Clone your repository down to your local system, and happy modding!
 
 ## What's In This Project?
-- some things
-- some other things
-
+- A boilerplate mod project for SkaterXL.
+  - Contains 2 classes, `Main.cs` and `Settings.cs`.  `Main.cs` is generally your starting point our how the mod will initially get invoked (configured via `Info.json`).  `Settings.cs` is a basic implementation of Unity Mod Manager settings -- you could use this to save/load mod settings that display in the Unity Mod Manager pop up.
 ## What Are Workflows and How Will They Help Me?
 - they're awesome
 - you should use them
