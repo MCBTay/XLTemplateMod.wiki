@@ -23,5 +23,6 @@ A brief overview of some of the files:
   - `repository.json` - this is used by Unity Mod Manager.  Keeping this file up to date (the workflows will do it for you 😉) allows you to update the mod within Unity Mod Manager.
 
 ## What Are Workflows and How Will They Help Me?
-- they're awesome
-- you should use them
+Simply put, workflows are a way to automate repetitive tasks that are a part of your development process.  They also provide a way to ensure that your code is buildable on a system other than your own, which is always a good idea.  There are two workflow files in this template project, with more details explained below:
+- `msbuild.yml` - 
+- `deploy.yml` - 
