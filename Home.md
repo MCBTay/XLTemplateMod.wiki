@@ -9,7 +9,9 @@ Welcome to the XLTemplateMod wiki!
 1. Clone your repository down to your local system, and happy modding!
 
 ## What Is This Project?
-- This is a boilerplate mod project for SkaterXL that allows you to quickly get a buildable, installable mod running within minutes with CI/CD capabilities in Github.
+This is a boilerplate mod project for SkaterXL that allows you to quickly get a buildable, installable mod running within minutes with CI/CD capabilities in Github.
+
+A brief overview of some of the files.
   - `.github/workflows/msbuild.yml` - A Github Actions workflow that will automatically build your project on any commit to `main` or merged pull request into `main`. 
   - `.github/workflows/deploy.yml` - A Github Actions workflow that will automatically build, compress, and deploy your version to mod.io with changelogs.
   - `ProjectName\Main.cs` is generally your starting point our how the mod will initially get invoked (configured via `Info.json`).  
