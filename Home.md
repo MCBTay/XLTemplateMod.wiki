@@ -15,8 +15,9 @@ Welcome to the XLTemplateMod wiki!
     - `Settings.cs` is a basic implementation of Unity Mod Manager settings -- you could use this to save/load mod settings that display in the Unity Mod 
 Manager pop up.
     - `.gitignore` - Standard Github VisualStudio .gitignore.  Keeps you from unintentionally versioning files that are generated at compile time, for example.
-    - `repository.json` - this is used by Unity Mod Manager.  Keeping this file up to date (the workflows will do it for you 😉) allows you to update the mod within Unity Mod Manager.
     - `README.md` - basic readme, by default only has the project name in it.
+    - `repository.json` - this is used by Unity Mod Manager.  Keeping this file up to date (the workflows will do it for you 😉) allows you to update the mod within Unity Mod Manager.
+
 ## What Are Workflows and How Will They Help Me?
 - they're awesome
 - you should use them
