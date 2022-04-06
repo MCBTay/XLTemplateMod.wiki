@@ -1,4 +1,3 @@
-## Getting Started
 1. Create new repository leveraging this template.  Once created, use the following steps to complete setup.
 1. [Generate workflow access token.](https://github.com/MCBTay/XLTemplateMod/wiki/Generate-Workflow-Access-Token)
 1. [Create repository secret.](https://github.com/MCBTay/XLTemplateMod/wiki/Create-Repository-Secret)
