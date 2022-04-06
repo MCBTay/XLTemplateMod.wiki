@@ -24,15 +24,15 @@ A brief overview of some of the files:
 
 Simply put, workflows are a way to automate repetitive tasks that are a part of your development process.  They also provide a way to ensure that your code is buildable on a system other than your own, which is always a good idea.  There are two workflow files in this template project, with more details explained below:
 - `msbuild.yml` - This is a continuous integration workflow.  Commits to `main` and pull requests into `main` will trigger this action.
-  - Installs some dependencies and tools.
-  - **Optional:** Commented out in the file are steps to use [SonarCloud](https://sonarcloud.io/) for static code analysis.  It's fine to leave this commented out if you never plan to use it.
-  - Builds your solution in `Release` configuration.
-  - Creates a zip file that is your installable mod and uploads it as an artifact to the build.
+  1. Installs some dependencies and tools.
+  1. **Optional:** Commented out in the file are steps to use [SonarCloud](https://sonarcloud.io/) for static code analysis.  It's fine to leave this commented out if you never plan to use it.
+  1. Builds your solution in `Release` configuration.
+  1. Creates a zip file that is your installable mod and uploads it as an artifact to the build.
 - `deploy.yml` - This runs when you create a release on Github.  You simply create the release, giving it a tag/version number, title, and description/changelog, and publish it.  This action will get triggered and perform:
-  - Installs some dependencies and tools
-  - Updates and commits your `Info.json` file with the new version number you entered.
-  - Builds your solution in `Release` configuration.
-  - Runs any unit tests, if there are any.
-  - Creates a zip file that is your installable mod and uploads it as an artifact to the release.
-  - Updates `repository.json` file with your new release.
-  - **Optional:** Commented out in the file is a task that can upload the zip that was just built straight to [mod.io](https://skaterxl.mod.io/).  This requires you have the mod ID, so this doesn't have the capability to _create_ mods on mod.io.  You would need to create the mod and upload the initial release.  After that, if you'd simply need to create a token on mod.io that the workflow can use, and find your mod id.
+  1. Installs some dependencies and tools
+  1. Updates and commits your `Info.json` file with the new version number you entered.
+  1. Builds your solution in `Release` configuration.
+  1. Runs any unit tests, if there are any.
+  1. Creates a zip file that is your installable mod and uploads it as an artifact to the release.
+  1. Updates `repository.json` file with your new release.
+  1. **Optional:** Commented out in the file is a task that can upload the zip that was just built straight to [mod.io](https://skaterxl.mod.io/).  This requires you have the mod ID, so this doesn't have the capability to _create_ mods on mod.io.  You would need to create the mod and upload the initial release.  After that, if you'd simply need to create a token on mod.io that the workflow can use, and find your mod id.
