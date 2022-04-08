@@ -5,6 +5,9 @@ By default, there is a [step](https://github.com/nickelc/upload-to-modio) at the
 ⚠️⚠️ **NOTE:** Because this action requires a mod ID, you will need to create the mod and upload your initial release manually.  Once you've uploaded your initial release, this step will then be able to automatically upload any subsequent versions.
 
 ## Generate mod.io Token
+- Go to your user profile on mod.io.
+- On the left hand side, select the API Access tab.
+- Generate an OAuth 2 Management token with read+write access.
 
 ## Add Token as Secret
 - Go to the repository's `Settings` -> `Secrets` -> `Actions`.  Click `New repository secret`.
