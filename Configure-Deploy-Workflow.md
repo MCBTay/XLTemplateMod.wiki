@@ -4,4 +4,10 @@ By default, there is a [step](https://github.com/nickelc/upload-to-modio) at the
 
 **NOTE:** Because this action requires a mod ID, you will need to create the mod and upload your initial release manually.  Once you've uploaded your initial release, this step will then be able to automatically upload any subsequent versions.
 
+## Generate mod.io Token
 
+## Add Token as Secret
+
+## Get Mod ID
+
+## Uncomment
