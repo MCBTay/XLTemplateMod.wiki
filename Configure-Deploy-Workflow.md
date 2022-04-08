@@ -13,5 +13,9 @@ By default, there is a [step](https://github.com/nickelc/upload-to-modio) at the
 ![image](https://user-images.githubusercontent.com/1085747/162532461-4d2e0b46-74b4-4e5e-b895-6fcc60e1586e.png)
 
 ## Get Mod ID
+Assuming you've already created your mod on mod.io, the way I've found it easiest to acquire mod IDs has been through the mod.io API.  If there's an easier way to acquire this ID, I'd love to hear about it!
+
+Using the `https://api.mod.io/v1/games/629/mods?name-lk=modname` endpoint, replacing `modname` with the name of your mod,  you can effectively "search" for your mod by name.  The `629` is significant as it is SkaterXL's game ID on mod.io.  For documentation on how to call mod.io's API, [look here](https://docs.mod.io/#getting-started).
 
 ## Uncomment
+Now that we've gotten created our MODIO_TOKEN secret and gotten our mod's ID, we can configure and uncomment out the last step in [deploy.yml](..\..\.github\workflows\deploy.yml)
