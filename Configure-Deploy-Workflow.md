@@ -18,4 +18,4 @@ Assuming you've already created your mod on mod.io, the way I've found it easies
 Using the `https://api.mod.io/v1/games/629/mods?name-lk=modname` endpoint, replacing `modname` with the name of your mod,  you can effectively "search" for your mod by name.  The `629` is significant as it is SkaterXL's game ID on mod.io.  For documentation on how to call mod.io's API, [look here](https://docs.mod.io/#getting-started).
 
 ## Uncomment
-Now that we've gotten created our MODIO_TOKEN secret and gotten our mod's ID, we can configure and uncomment out the last step in [deploy.yml](..\..\.github\workflows\deploy.yml)
+Now that we've gotten created our MODIO_TOKEN secret and gotten our mod's ID, we can configure and uncomment out the last step in [deploy.yml](../../.github/workflows/deploy.yml)
