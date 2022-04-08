@@ -20,5 +20,7 @@ Using the `https://api.mod.io/v1/games/629/mods?name-lk=modname` endpoint, repla
 ## Uncomment
 Now that we've gotten created our MODIO_TOKEN secret and gotten our mod's ID, we can configure and uncomment out the last step in [deploy.yml](../blob/main/%7B%7Bcookiecutter.project_name%7D%7D/.github/workflows/deploy.yml#:~:text=%23%2D%20uses%3A%20nickelc/upload,release.body%20%7D%7D%7B%25%20endraw%20%25%7D)
 
-To uncomment, simply remove the `#` in front of each line in the step.
+- Find `mod: 0` and replace the `0` with the ID for your mod.
+- To uncomment, simply remove the `#` in front of each line in the step.
+
 ![image](https://user-images.githubusercontent.com/1085747/162534329-8b3cc323-21f8-42f0-9255-69a840d63403.png)
